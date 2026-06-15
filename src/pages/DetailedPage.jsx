@@ -1,6 +1,8 @@
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import * as D from "../styles/StyledDetailPage";
+import CommentItem from "../components/CommentItem";
+import SelectedItem from "../components/SelectedItem";
 
 
 const Detail = () => {
@@ -31,20 +33,25 @@ return (
 
     <D.Body>
     <D.Contents>
-        <D.Item>
-
-        </D.Item>
+        <SelectedItem />
         <D.Graph>
 
         </D.Graph>
 
         <D.CommentBox>
-
+            <div className="CommentTitle">댓글</div>
+            <CommentItem />
+            <CommentItem />
         </D.CommentBox>
     </D.Contents>
 
     <D.SideBar>
-
+        <div className="SideBarTitle">착한 대안상품</div>
+        <D.SideBarItems/>
+        <D.SideBarItems/>
+        <D.SideBarItems/>
+        <D.SideBarItems/>
+        <D.SideBarItems/>
     </D.SideBar>
     </D.Body>
 </D.Container>
