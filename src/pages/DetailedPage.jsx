@@ -3,7 +3,8 @@ import { useNavigate } from "react-router-dom";
 import * as D from "../styles/StyledDetailPage";
 import CommentItem from "../components/CommentItem";
 import SelectedItem from "../components/SelectedItem";
-
+import SideBarItems from "../components/SideBarItems";
+import Graph from "../components/Graph";
 
 const Detail = () => {
     const navigate = useNavigate();
@@ -34,10 +35,7 @@ return (
     <D.Body>
     <D.Contents>
         <SelectedItem />
-        <D.Graph>
-
-        </D.Graph>
-
+        <Graph />
         <D.CommentBox>
             <div className="CommentTitle">댓글</div>
             <CommentItem />
@@ -47,11 +45,13 @@ return (
 
     <D.SideBar>
         <div className="SideBarTitle">착한 대안상품</div>
-        <D.SideBarItems/>
-        <D.SideBarItems/>
-        <D.SideBarItems/>
-        <D.SideBarItems/>
-        <D.SideBarItems/>
+        <D.SideBarItemList>
+            <SideBarItems/>
+            <SideBarItems/>
+            <SideBarItems/>
+            <SideBarItems/>
+            <SideBarItems/>
+        </D.SideBarItemList>
     </D.SideBar>
     </D.Body>
 </D.Container>

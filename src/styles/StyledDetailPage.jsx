@@ -78,18 +78,6 @@ export const Contents = styled.div`
 `;
 
 
-
-export const Graph = styled.div`
-    width: 768px;
-    height: 311px;
-    box-sizing: border-box;
-    padding: 25px;
-    margin: 60px 0;
-    border-radius: 8px;
-    background: var(--Colors-Neutral-1000, #0A0A0B);
-    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.00);
-`;
-
 export const CommentBox = styled.div`
     .CommentTitle {
         color: #1A1C1E;
@@ -112,7 +100,6 @@ export const SideBar = styled.div`
     padding: 20px;
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
     border-radius: 12px;
     background: #FFF;
     box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.00);
@@ -130,14 +117,9 @@ export const SideBar = styled.div`
     }
 `;
 
-export const SideBarItems = styled.div`
+export const SideBarItemList = styled.div`
     display: flex;
-    width: 292px;
-    height: 84px;
-    box-sizing: border-box;
-    padding: 12px;
-    margin-bottom: 16px;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
+    flex-direction: column;
+    gap: 16px;
 `;
+
